@@ -32,6 +32,4 @@
 -   Polygon blockchain + Smart Contracts
 -  Node.js backend + Carbon APIs
 - Real-time geolocation integration
- 
-## Copyright
-© 2026 Alex Junior. All rights reserved.
+
