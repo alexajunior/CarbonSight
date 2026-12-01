@@ -46,7 +46,7 @@ export function IntroSplash({ onDone }: { onDone: () => void }) {
 
   return (
     <motion.div
-      className="fixed inset-0 z-[100] mx-auto max-w-[430px] overflow-hidden bg-foreground"
+      className="intro-splash fixed inset-0 z-[100] mx-auto max-w-[430px] overflow-hidden bg-foreground"
       animate={leaving ? { opacity: 0, scale: 1.06 } : { opacity: 1, scale: 1 }}
       transition={{ duration: FADE_MS / 1000, ease: [0.16, 1, 0.3, 1] as const }} data-oid="30e2a146f9" data-oid-component-root="true" data-oid-text-editable="false"
     >

@@ -17,9 +17,9 @@ export function AddMenu({
 }) {
   if (!open) return null
   return (
-    <div className="fixed inset-0 z-30 mx-auto max-w-[430px]" data-oid="5a94d7b9be" data-oid-component-root="true">
+    <div className="fixed inset-0 z-30" data-oid="5a94d7b9be" data-oid-component-root="true">
       <button type="button" aria-label="Close menu" onClick={onClose} className="absolute inset-0 bg-background/70 backdrop-blur-sm animate-fade-in" data-oid="fbfb07fe10" />
-      <div className="absolute inset-x-5 bottom-32 grid grid-cols-2 gap-3 animate-fade-in" data-oid="88099d0639">
+      <div className="absolute inset-x-5 bottom-32 mx-auto grid max-w-[430px] grid-cols-2 gap-3 animate-fade-in lg:inset-x-8 lg:bottom-auto lg:top-1/2 lg:max-w-3xl lg:-translate-y-1/2 lg:grid-cols-4" data-oid="88099d0639">
         <button type="button" onClick={onScan} className="flex flex-col items-center gap-3 rounded-3xl bg-card px-4 py-6 shadow-pop-lg" data-oid="8de600e302">
           <ScanBarcode className="size-7" strokeWidth={2.2} data-oid="e6dbbc20e4" />
           <span className="text-sm font-bold" data-oid="e52e628807">Scan anything</span>

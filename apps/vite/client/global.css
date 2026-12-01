@@ -191,3 +191,117 @@
     -webkit-tap-highlight-color: transparent;
   }
 }
+
+.home-dashboard,
+.progress-dashboard,
+.challenges-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.challenges-dashboard {
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .app-tabbar {
+    position: static;
+    inset: auto;
+    max-width: none;
+    margin: 0 0 2rem;
+    padding: 0;
+  }
+
+  .app-tabbar > div {
+    width: 100%;
+    gap: 1.25rem;
+  }
+
+  .app-tabbar > div > div {
+    flex: 0 1 38rem;
+  }
+
+  .app-tabbar > div > div > button {
+    height: 3rem;
+    flex-direction: row;
+    gap: 0.6rem;
+    padding: 0 1rem;
+    font-size: 0.75rem;
+  }
+
+  .app-tabbar button[aria-label="Add"] {
+    width: auto;
+    height: 3rem;
+    margin-left: auto;
+    gap: 0.5rem;
+    padding: 0 1.25rem;
+    border-radius: 1rem;
+  }
+
+  .app-tabbar button[aria-label="Add"]::after {
+    content: "Add entry";
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+
+  .home-dashboard {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(21rem, 0.9fr);
+    grid-template-areas:
+      "intro intro"
+      "summary scan"
+      "week meals"
+      "activity activity";
+    align-items: start;
+    gap: 1.25rem 1.5rem;
+  }
+
+  .home-intro { grid-area: intro; }
+  .home-week { grid-area: week; }
+  .home-summary { grid-area: summary; }
+  .home-scan { grid-area: scan; }
+  .home-meals { grid-area: meals; }
+  .home-activity { grid-area: activity; }
+
+  .progress-dashboard {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    grid-template-areas:
+      "heading heading"
+      "stats stats"
+      "week average"
+      "week breakdown"
+      "tip tip"
+      "source source";
+    align-items: start;
+    gap: 1.25rem;
+  }
+
+  .progress-heading { grid-area: heading; }
+  .progress-stats { grid-area: stats; }
+  .progress-week { grid-area: week; }
+  .progress-average { grid-area: average; }
+  .progress-breakdown { grid-area: breakdown; }
+  .progress-tip { grid-area: tip; }
+  .progress-dashboard > button { grid-area: source; margin: 0; }
+
+  .challenges-dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "heading heading"
+      "featured custom";
+    align-items: start;
+    gap: 1.5rem;
+  }
+
+  .challenges-heading { grid-area: heading; }
+  .challenges-featured { grid-area: featured; }
+  .challenges-custom { grid-area: custom; }
+
+  .intro-splash {
+    max-width: none;
+    margin: 0;
+  }
+}

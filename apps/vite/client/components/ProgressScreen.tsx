@@ -32,10 +32,10 @@ export function ProgressScreen() {
   const tip = TIPS[top]
 
   return (
-    <div className="space-y-5" data-oid="3341a3cc3f" data-oid-component-root="true">
-      <h1 className="text-3xl font-extrabold tracking-tight" data-oid="e07cec32f8">Progress</h1>
+    <div className="progress-dashboard" data-oid="3341a3cc3f" data-oid-component-root="true">
+      <h1 className="progress-heading text-3xl font-extrabold tracking-tight" data-oid="e07cec32f8">Progress</h1>
 
-      <section className="grid grid-cols-2 gap-3" data-oid="cc169aae4c">
+      <section className="progress-stats grid grid-cols-2 gap-3" data-oid="cc169aae4c">
         <div className="rounded-3xl bg-card p-5 shadow-pop" data-oid="dcb5852698">
           <Flame className="size-6 text-sun" strokeWidth={2.6} data-oid="98ebb00db5" />
           <p className="mt-3 text-4xl font-extrabold" data-oid="0a6c0be921">{streak}</p>
@@ -48,7 +48,7 @@ export function ProgressScreen() {
         </div>
       </section>
 
-      <section className="rounded-3xl bg-card p-5 shadow-pop" data-oid="7477fcc9d1">
+      <section className="progress-week rounded-3xl bg-card p-5 shadow-pop" data-oid="7477fcc9d1">
         <div className="flex items-end justify-between" data-oid="5892519804">
           <div data-oid="052e2f6298">
             <h2 className="font-bold" data-oid="0d7f836e01">This week</h2>
@@ -82,7 +82,7 @@ export function ProgressScreen() {
         </div>
       </section>
 
-      <section className="flex items-center gap-4 rounded-3xl bg-card p-5 shadow-pop" data-oid="9c236d1aa2">
+      <section className="progress-average flex items-center gap-4 rounded-3xl bg-card p-5 shadow-pop" data-oid="9c236d1aa2">
         <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-mint text-primary" data-oid="8b496e1ce5">
           {vsAvg >= 0 ? <TrendingDown className="size-6" strokeWidth={2.6} data-oid="c148fbb792" /> : <TrendingUp className="size-6" strokeWidth={2.6} data-oid="b79515b3a7" />}
         </span>
@@ -95,7 +95,7 @@ export function ProgressScreen() {
         </div>
       </section>
 
-      <section className="rounded-3xl bg-card p-5 shadow-pop" data-oid="13fcfc0cce">
+      <section className="progress-breakdown rounded-3xl bg-card p-5 shadow-pop" data-oid="13fcfc0cce">
         <h2 className="font-bold" data-oid="3c1d5e68e6">Breakdown</h2>
         <div className="mt-3 flex h-3 gap-1 overflow-hidden rounded-full" data-oid="a3a1ce8bd9">
           <div className="rounded-full bg-sky" style={{ width: `${(cats.travel / catSum) * 100}%` }} data-oid="e08136aeb1" data-oid-style-dynamic="width" />
@@ -123,7 +123,7 @@ export function ProgressScreen() {
         </ul>
       </section>
 
-      <section className="flex gap-4 rounded-3xl bg-foreground p-5 text-background shadow-pop" data-oid="6f3e167795">
+      <section className="progress-tip flex gap-4 rounded-3xl bg-foreground p-5 text-background shadow-pop" data-oid="6f3e167795">
         <Lightbulb className="mt-0.5 size-6 shrink-0 text-sun" strokeWidth={2.4} data-oid="e04e9025e7" />
         <div data-oid="77cd559223">
           <p className="text-xs font-bold uppercase tracking-wider text-background/60" data-oid="98974bd753">Swap of the week</p>

@@ -4,7 +4,7 @@ export type Tab = "home" | "progress" | "goals" | "ranks"
 
 export function TabBar({ tab, onTab, onAdd, adding }: { tab: Tab; onTab: (t: Tab) => void; onAdd: () => void; adding: boolean }) {
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-40 mx-auto max-w-[430px] px-4 pb-8" data-oid="e7d267ec53" data-oid-component-root="true">
+    <nav className="app-tabbar fixed inset-x-0 bottom-0 z-40 mx-auto max-w-[430px] px-4 pb-8" data-oid="e7d267ec53" data-oid-component-root="true">
       <div className="flex items-center gap-3" data-oid="63f68ba731">
         <div className="flex flex-1 items-center rounded-[28px] bg-card p-1.5 shadow-pop-lg" data-oid="d9a5f27768">
           <button

@@ -12,9 +12,9 @@ export function ProfileSheet({ open, onClose, sync }: { open: boolean; onClose: 
   const initial = (user.name || user.email || "G").charAt(0).toUpperCase()
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center" data-oid="e8d0723ae9" data-oid-component-root="true">
+    <div className="fixed inset-0 z-50 flex items-end justify-center lg:items-center lg:px-6 lg:py-8" data-oid="e8d0723ae9" data-oid-component-root="true">
       <button type="button" aria-label="Close" onClick={onClose} className="absolute inset-0 bg-foreground/40 animate-fade-in" data-oid="092473b909" />
-      <div role="dialog" aria-modal="true" aria-label="Your profile" className="relative w-full max-w-[430px] rounded-t-[32px] bg-background px-5 pb-12 pt-5 animate-sheet-up" data-oid="377166fb0e">
+      <div role="dialog" aria-modal="true" aria-label="Your profile" className="relative w-full max-w-[430px] rounded-t-[32px] bg-background px-5 pb-12 pt-5 animate-sheet-up lg:max-w-xl lg:rounded-3xl" data-oid="377166fb0e">
         <button type="button" onClick={onClose} aria-label="Close profile" className="absolute right-4 top-4 flex size-10 items-center justify-center rounded-full bg-card shadow-pop-sm" data-oid="923124b862">
           <X className="size-5" strokeWidth={2.6} data-oid="756c03768c" />
         </button>

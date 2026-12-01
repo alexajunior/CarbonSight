@@ -4,7 +4,8 @@
 
 CarbonSight is a mobile-first carbon tracker for scanning products, logging everyday
 choices, and following progress and sustainability goals. User data is stored locally
-on the device by default.
+on the device by default. On laptop screens, the dashboard widens into multiple columns
+and navigation moves above the content.
 
 ## Run locally
 

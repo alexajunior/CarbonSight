@@ -211,7 +211,7 @@ export function ScannerOverlay({
   const busy = status === "looking" || status === "thinking"
 
   return (
-    <div className="fixed inset-0 z-[60] mx-auto flex max-w-[430px] flex-col bg-foreground text-background" data-oid="b07f788b9c" data-oid-component-root="true" data-oid-text-editable="false" data-oid-text-source="element:video|element:div|element:div|element:div|expression:c5f5ce17490a|element:div|element:div|element:input|element:input">
+    <div className="fixed inset-0 z-[60] mx-auto flex max-w-[430px] flex-col bg-foreground text-background lg:inset-6 lg:max-w-5xl lg:rounded-3xl" data-oid="b07f788b9c" data-oid-component-root="true" data-oid-text-editable="false" data-oid-text-source="element:video|element:div|element:div|element:div|expression:c5f5ce17490a|element:div|element:div|element:input|element:input">
       <video ref={videoRef} muted playsInline autoPlay className="absolute inset-0 h-full w-full object-cover" data-oid="f76e0e1d12" />
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_35%,rgb(0_0_0/0.65)_80%)]" data-oid="141c9a600b" />
 

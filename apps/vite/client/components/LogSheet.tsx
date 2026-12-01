@@ -47,13 +47,13 @@ export function LogSheet({ open, onClose }: { open: boolean; onClose: () => void
   const clamp = (n: number) => Math.min(Math.max(n, activity.step), activity.max)
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center" data-oid="5e723d482e" data-oid-component-root="true">
+    <div className="fixed inset-0 z-50 flex items-end justify-center lg:items-center lg:px-6 lg:py-8" data-oid="5e723d482e" data-oid-component-root="true">
       <button type="button" aria-label="Close" onClick={onClose} className="absolute inset-0 bg-foreground/50 animate-fade-in" data-oid="1cf24b2ecf" />
       <div
         role="dialog"
         aria-modal="true"
         aria-label="Log an activity"
-        className="relative max-h-[92vh] w-full max-w-[430px] overflow-y-auto rounded-t-[36px] border border-b-0 border-border bg-background px-5 pb-10 pt-3 animate-sheet-up" data-oid="6824167d6d" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|element:div|expression:7c777ba4a9e6|element:div|element:div|element:button"
+        className="relative max-h-[92vh] w-full max-w-[430px] overflow-y-auto rounded-t-[36px] border border-b-0 border-border bg-background px-5 pb-10 pt-3 animate-sheet-up lg:max-w-2xl lg:rounded-3xl lg:border-b" data-oid="6824167d6d" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|element:div|expression:7c777ba4a9e6|element:div|element:div|element:button"
       >
         <div className="mx-auto mb-4 h-1.5 w-12 rounded-full bg-foreground/30" data-oid="2ea03119ed" />
         <div className="mb-5 flex items-center justify-between" data-oid="31800c0cc1">

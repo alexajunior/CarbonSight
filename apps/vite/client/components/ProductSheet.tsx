@@ -31,9 +31,9 @@ export function ProductSheet({
   const kmDriven = Math.max(1, Math.round(product.kg / 0.17))
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center" data-oid="e66b37d635" data-oid-component-root="true">
+    <div className="fixed inset-0 z-50 flex items-end justify-center lg:items-center lg:px-6 lg:py-8" data-oid="e66b37d635" data-oid-component-root="true">
       <button type="button" aria-label="Close" onClick={onClose} className="absolute inset-0 bg-foreground/40 animate-fade-in" data-oid="c85b878518" />
-      <div role="dialog" aria-modal="true" aria-label={product.name} className="relative max-h-[92vh] w-full max-w-[430px] overflow-y-auto rounded-t-[32px] bg-background pb-10 animate-sheet-up" data-oid="8b2e7bf3b9">
+      <div role="dialog" aria-modal="true" aria-label={product.name} className="relative max-h-[92vh] w-full max-w-[430px] overflow-y-auto rounded-t-[32px] bg-background pb-10 animate-sheet-up lg:max-w-2xl lg:rounded-3xl" data-oid="8b2e7bf3b9">
         <div className="relative flex h-60 items-center justify-center overflow-hidden bg-gradient-to-br from-haldi/25 via-muted to-saffron/20" data-oid="5a52c73391" data-oid-text-editable="false" data-oid-text-source="expression:d8126fa1823a|expression:11601eafd9ad|expression:aab940d67f71|element:button">
           {product.source === "local" ? (
             <Utensils className="absolute size-14 text-muted-foreground/50" strokeWidth={1.8} data-oid="5091bf463a" />

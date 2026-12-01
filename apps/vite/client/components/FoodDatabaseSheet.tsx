@@ -54,7 +54,7 @@ export function FoodDatabaseSheet({ open, onClose, onPick }: { open: boolean; on
   const local = searchIndiaFoods(query, category)
 
   return (
-    <div className="fixed inset-0 z-50 mx-auto flex max-w-[430px] flex-col bg-background animate-fade-in" data-oid="520b31ea87" data-oid-component-root="true">
+    <div className="fixed inset-0 z-50 mx-auto flex max-w-[430px] flex-col bg-background animate-fade-in lg:inset-y-6 lg:max-w-3xl lg:rounded-3xl" data-oid="520b31ea87" data-oid-component-root="true">
       <div className="px-5 pb-3 pt-14" data-oid="8ca88f194c">
         <div className="flex items-center gap-3" data-oid="c13617f2e6">
           <button type="button" onClick={onClose} aria-label="Back" className="flex size-10 shrink-0 items-center justify-center rounded-full bg-card shadow-pop-sm" data-oid="476ac95dca">

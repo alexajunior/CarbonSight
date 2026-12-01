@@ -93,8 +93,9 @@ function App() {
         <div className="aurora-blob absolute -right-32 top-40 size-[340px] rounded-full bg-haldi/35 [animation-delay:-5s]" data-oid="6bc15546eb" />
         <div className="aurora-blob absolute -bottom-32 left-10 size-[360px] rounded-full bg-sky/25 [animation-delay:-10s]" data-oid="9ee0ff4dff" />
       </div>
-      <div className="relative mx-auto max-w-[430px] px-5 pb-36 pt-14" data-oid="6c4b76cbfc" data-oid-text-editable="false">
+      <div className="app-shell relative mx-auto max-w-[430px] px-5 pb-36 pt-14 lg:max-w-7xl lg:px-10 lg:pb-12 lg:pt-8" data-oid="6c4b76cbfc" data-oid-text-editable="false">
         <AppHeader onScan={() => openScanner()} />
+        <TabBar tab={tab} onTab={changeTab} onAdd={() => setMenuOpen((o) => !o)} adding={menuOpen} />
         {!online && (
           <div role="status" className="mb-5 flex items-center gap-3 rounded-2xl bg-foreground px-4 py-3 text-background shadow-pop" data-oid="e74cc407c9">
             <WifiOff className="size-5 shrink-0 text-haldi" strokeWidth={2.4} data-oid="7788008486" />
@@ -119,7 +120,6 @@ function App() {
         }}
         onGoal={() => changeTab("goals")}
       />
-      <TabBar tab={tab} onTab={changeTab} onAdd={() => setMenuOpen((o) => !o)} adding={menuOpen} />
       <LogSheet open={logOpen} onClose={() => setLogOpen(false)} />
       <ScannerOverlay
         open={scanner.open}

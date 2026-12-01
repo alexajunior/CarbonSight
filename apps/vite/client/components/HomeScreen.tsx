@@ -53,13 +53,13 @@ export function HomeScreen({ onScan }: { onScan: () => void }) {
   }, [])
 
   return (
-    <div className="space-y-5" data-oid="b16bc23337" data-oid-component-root="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|element:section|element:button|expression:7b7a1fe9c65c|element:section">
-      <div data-oid="d8ab83ebd3">
+    <div className="home-dashboard" data-oid="b16bc23337" data-oid-component-root="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|element:section|element:button|expression:7b7a1fe9c65c|element:section">
+      <div className="home-intro" data-oid="d8ab83ebd3">
         <p className="text-sm font-semibold text-muted-foreground" data-oid="611f7071e0">{greeting(hour)}</p>
         <h1 className="font-display text-[30px] font-bold leading-tight tracking-tight" data-oid="37ef72cd6d">Your footprint today</h1>
       </div>
 
-      <div className="flex justify-between rounded-[22px] bg-card p-1.5 shadow-pop-sm" data-oid="2171e3dbd5">
+      <div className="home-week flex justify-between rounded-[22px] bg-card p-1.5 shadow-pop-sm" data-oid="2171e3dbd5">
         {week.map((d, index) => {
           const dayTotal = totalForDay(entries, d)
           const date = new Date(`${d}T12:00:00`)
@@ -84,7 +84,7 @@ export function HomeScreen({ onScan }: { onScan: () => void }) {
         })}
       </div>
 
-      <section className="rounded-[32px] bg-card p-5 shadow-pop-lg" data-oid="ff69f5ade0">
+      <section className="home-summary rounded-[32px] bg-card p-5 shadow-pop-lg" data-oid="ff69f5ade0">
         <div className="flex items-center gap-4" data-oid="b4b898a12c">
           <div className="min-w-0 flex-1" data-oid="1f086b2525">
             <p className="text-xs font-bold uppercase tracking-[0.14em] text-muted-foreground" data-oid="3bfb2b049b">Emitted</p>
@@ -155,7 +155,7 @@ export function HomeScreen({ onScan }: { onScan: () => void }) {
       <button
         type="button"
         onClick={onScan}
-        className="group relative block w-full overflow-hidden rounded-[32px] bg-foreground p-5 text-left text-background shadow-pop-lg transition-transform active:scale-[0.98]" data-oid="5712d3cb6b"
+        className="home-scan group relative block w-full overflow-hidden rounded-[32px] bg-foreground p-5 text-left text-background shadow-pop-lg transition-transform active:scale-[0.98]" data-oid="5712d3cb6b"
       >
         <span className="aurora-blob pointer-events-none absolute -right-16 -top-16 size-48 rounded-full bg-primary/50" data-oid="f832a05d04" />
         <span className="aurora-blob pointer-events-none absolute -bottom-20 left-10 size-44 rounded-full bg-haldi/30 [animation-delay:-6s]" data-oid="338a893060" />
@@ -186,7 +186,7 @@ export function HomeScreen({ onScan }: { onScan: () => void }) {
       </button>
 
       {day === today && (
-        <section data-oid="2059644d31">
+        <section className="home-meals" data-oid="2059644d31">
           <div className="mb-3 flex items-end justify-between px-1" data-oid="b65e582bc3">
             <h2 className="font-display text-lg font-bold" data-oid="68edec711b">{meal.title}</h2>
             <p className="text-xs font-semibold text-muted-foreground" data-oid="dbe4f7b00b">1 tap · 1 serving</p>
@@ -219,7 +219,7 @@ export function HomeScreen({ onScan }: { onScan: () => void }) {
         </section>
       )}
 
-      <section data-oid="d1b8049d2b" data-oid-text-editable="false" data-oid-text-source="element:div|expression:31a989e2b5f4">
+      <section className="home-activity" data-oid="d1b8049d2b" data-oid-text-editable="false" data-oid-text-source="element:div|expression:31a989e2b5f4">
         <div className="mb-3 flex items-end justify-between px-1" data-oid="1e6160b520">
           <h2 className="font-display text-lg font-bold" data-oid="12e2e7b4f2">Activity</h2>
           <p className="text-xs font-semibold text-muted-foreground" data-oid="e70e960026" data-oid-text-editable="false" data-oid-text-source="expression:06f47f004d5f|text">{items.length} logged</p>

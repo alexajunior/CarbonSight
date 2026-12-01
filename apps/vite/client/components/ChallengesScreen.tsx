@@ -15,13 +15,13 @@ export function ChallengesScreen() {
   }
 
   return (
-    <div className="space-y-6" data-oid="dd3f6b4f2c" data-oid-component-root="true">
-      <div data-oid="07bad297fd">
+    <div className="challenges-dashboard" data-oid="dd3f6b4f2c" data-oid-component-root="true">
+      <div className="challenges-heading" data-oid="07bad297fd">
         <h1 className="font-display text-[44px] font-extrabold leading-[0.95] tracking-tight" data-oid="ad1c4f12df">Small goals, real points.</h1>
         <p className="mt-2 text-sm font-medium text-muted-foreground" data-oid="c4b7216c1a">Finish a challenge to earn points and climb the leaderboard.</p>
       </div>
 
-      <section className="space-y-3" data-oid="aa0863d6c9">
+      <section className="challenges-featured space-y-3" data-oid="aa0863d6c9">
         <h2 className="font-display text-xl font-extrabold" data-oid="15939734d4">Featured challenges</h2>
         <div className="flex items-center gap-3 rounded-3xl border border-l-4 border-border border-l-foreground bg-card p-4 shadow-pop-sm" data-oid="5130367fe1">
           <div className="min-w-0 flex-1" data-oid="6ac9e0d511">
@@ -52,7 +52,7 @@ export function ChallengesScreen() {
         </div>
       </section>
 
-      <section className="space-y-3" data-oid="7d4a142fec">
+      <section className="challenges-custom space-y-3" data-oid="7d4a142fec">
         <h2 className="font-display text-xl font-extrabold" data-oid="3274d211c6">Your own goals</h2>
         <form onSubmit={submit} className="rounded-3xl border border-border bg-card p-4 shadow-pop" data-oid="0194748e9c">
           <label htmlFor="goal" className="text-xs font-extrabold uppercase tracking-wider" data-oid="2ff7bcc92c">New goal</label>
