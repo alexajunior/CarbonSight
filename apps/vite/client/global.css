@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+/* v4 scans source text, not the module graph. The CSS file lives at
+   apps/vite/client/global.css (client/ -> vite/ -> apps/ -> root), so
+   packages/ui/src is three levels up. Without this, @vibe/ui classes drop. */
+@source '../../../packages/ui/src';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: hsl(150 28% 96%);
+  --mint: hsl(150 60% 93%);
+  --saffron: hsl(154 74% 38%);
+  --haldi: hsl(84 78% 50%);
+  --brass: hsl(38 55% 72%);
+  --foreground: hsl(200 28% 9%);
+  --card: hsl(0 0% 100% / 0.62);
+  --card-foreground: hsl(200 28% 9%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(200 28% 9%);
+  --primary: hsl(154 74% 40%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(46 100% 62%);
+  --secondary-foreground: hsl(245 25% 10%);
+  --muted: hsl(160 18% 92%);
+  --muted-foreground: hsl(200 10% 42%);
+  --accent: hsl(12 100% 63%);
+  --accent-foreground: hsl(245 25% 10%);
+  --destructive: hsl(0 84% 58%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(160 16% 86%);
+  --input: hsl(160 16% 86%);
+  --ring: hsl(142 72% 40%);
+  --success: hsl(142 72% 48%);
+  --success-foreground: hsl(245 25% 10%);
+  --warning: hsl(38 92% 50%);
+  --warning-foreground: hsl(0 0% 10%);
+  --info: hsl(198 95% 60%);
+  --info-foreground: hsl(245 25% 10%);
+  --sky: hsl(206 90% 62%);
+  --coral: hsl(6 88% 64%);
+  --sun: hsl(36 96% 58%);
+  --grape: hsl(262 80% 70%);
+  --chart-1: hsl(198 95% 66%);
+  --chart-2: hsl(12 100% 63%);
+  --chart-3: hsl(46 100% 62%);
+  --chart-4: hsl(262 90% 74%);
+  --chart-5: hsl(142 72% 48%);
+  --radius: 1.25rem;
+}
+
+@theme inline {
+  --font-sans: 'Manrope', ui-sans-serif, sans-serif;
+  --font-display: 'Sora', ui-sans-serif, sans-serif;
+
+  /* Glass depth: a bright inner top edge plus a soft, tinted drop shadow. */
+  --shadow-pop: inset 0 1px 0 0 rgb(255 255 255 / 0.9), 0 0 0 1px rgb(255 255 255 / 0.55), 0 12px 32px -14px rgb(12 70 48 / 0.22);
+  --shadow-pop-sm: inset 0 1px 0 0 rgb(255 255 255 / 0.9), 0 0 0 1px rgb(255 255 255 / 0.5), 0 4px 14px -8px rgb(12 70 48 / 0.2);
+  --shadow-pop-lg: inset 0 1px 0 0 rgb(255 255 255 / 0.9), 0 0 0 1px rgb(255 255 255 / 0.55), 0 24px 56px -20px rgb(12 70 48 / 0.32);
+
+  --color-sky: var(--sky);
+  --color-mint: var(--mint);
+  --color-saffron: var(--saffron);
+  --color-haldi: var(--haldi);
+  --color-brass: var(--brass);
+  --color-coral: var(--coral);
+  --color-sun: var(--sun);
+  --color-grape: var(--grape);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+  --animate-fade-in: fade-in 0.4s ease-out;
+  --animate-shimmer: shimmer 2s linear infinite;
+  --animate-sheet-up: sheet-up 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes accordion-down {
+  from { height: 0; }
+  to { height: var(--radix-accordion-content-height); }
+}
+@keyframes accordion-up {
+  from { height: var(--radix-accordion-content-height); }
+  to { height: 0; }
+}
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes shimmer {
+  from { background-position: 0 0; }
+  to { background-position: -200% 0; }
+}
+@keyframes scanline {
+  0% { transform: translateY(-44px); }
+  50% { transform: translateY(44px); }
+  100% { transform: translateY(-44px); }
+}
+@keyframes confetti {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(105vh) rotate(540deg); opacity: 0.8; }
+}
+@keyframes steam {
+  0% { transform: translateY(0) scaleX(1); opacity: 0; }
+  20% { opacity: 0.55; }
+  100% { transform: translateY(-160px) scaleX(1.8); opacity: 0; }
+}
+.steam-wisp {
+  animation: steam 3.2s ease-out infinite;
+  filter: blur(14px);
+}
+.grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+@keyframes sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+/* Frosted glass for every card surface. */
+.bg-card {
+  -webkit-backdrop-filter: blur(22px) saturate(1.7);
+  backdrop-filter: blur(22px) saturate(1.7);
+}
+
+@keyframes aurora {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(6%, 4%, 0) scale(1.12); }
+}
+.aurora-blob {
+  animation: aurora 18s ease-in-out infinite;
+  filter: blur(70px);
+}
+
+.tech-grid {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--foreground) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--foreground) 5%, transparent) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(to bottom, black 0%, transparent 55%);
+}
+.dot-grid {
+  background-image: radial-gradient(color-mix(in srgb, var(--foreground) 4%, transparent) 1.2px, transparent 1.6px);
+  background-size: 18px 18px;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-tap-highlight-color: transparent;
+  }
+}

@@ -1,35 +1,34 @@
 
 
-# CarbonSight 🌱 
+# CarbonSight
 
-## How to Use
- 
-1.  Go to the live demo link
- 
-- Access the application through the provided demo URL.
-2.  Click 'Start Scanner'
- 
-- Tap the scan button to activate your camera.
-3.  Center a retail product barcode in the scan box
- 
-- Point your device at any product barcode and align it within the frame.
-4.  Instantly view the carbon footprint result
- 
-- See the environmental impact data displayed in real-time.
-5.  Complete challenges to earn points
- 
-- Participate in sustainability challenges to boost your score.
-6.  Watch your score update in leaderboard
- 
-- Track your progress and compete with the community.
-##   Features
--   📱 AR product scanning with live carbon footprint overlay
--   ⛓️ Blockchain verification on Polygon network
--  🏆 Reward system and community leaderboard
-- 💚 Store challenges for sustainability improvements
-##   Tech Stack
--   React Native + ARCore/ARKit
--   Polygon blockchain + Smart Contracts
--  Node.js backend + Carbon APIs
-- Real-time geolocation integration
+CarbonSight is a mobile-first carbon tracker for scanning products, logging everyday
+choices, and following progress and sustainability goals. User data is stored locally
+on the device by default.
+
+## Run locally
+
+Requires Node.js 22 or later and pnpm 9.15.0. Enable Corepack, install the locked
+dependencies, and start the Vite app:
+
+```sh
+corepack enable
+pnpm install --frozen-lockfile
+pnpm --filter @vibe/app-vite dev
+```
+
+## Publish to GitHub Pages
+
+The site is hosted from the repository root on GitHub Pages, with `carbonsight.xyz`
+configured as its custom domain. Build the client and copy its static output into the
+site root:
+
+```sh
+pnpm deploy:pages
+```
+
+Commit the generated root files and push to `main` to publish them. The original app
+source is in `apps/vite/client/`; shared UI components are in `packages/ui/`.
+
+Sign-in and cloud sync are currently paused; app data stays on the user's device.
 
