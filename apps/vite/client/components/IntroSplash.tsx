@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react"
 import { AnimatePresence, motion } from "framer-motion"
-import { Sprout } from "lucide-react"
 import { assetPath } from "../lib/assetPath"
 
 // 3 scenes × 2.5s + 2s logo + 0.5s fade-out = exactly 10 seconds.
@@ -91,14 +90,6 @@ export function IntroSplash({ onDone }: { onDone: () => void }) {
         </span>
       </div>
 
-      <button
-        type="button"
-        onClick={() => setLeaving(true)}
-        className="absolute right-5 top-[72px] z-20 rounded-full bg-background/20 px-4 py-1.5 text-xs font-bold text-background backdrop-blur" data-oid="cd4eb4cf42"
-      >
-        Skip
-      </button>
-
       <div className="absolute inset-x-6 bottom-20 z-10 text-background" data-oid="611d405b2b">
         <AnimatePresence mode="wait">
           {step === 0 && (
@@ -137,13 +128,11 @@ export function IntroSplash({ onDone }: { onDone: () => void }) {
               animate={{ scale: 1, rotate: 0, opacity: 1 }}
               transition={{ type: "spring", stiffness: 180, damping: 14, delay: 0.15 }} data-oid="f8ad7f8b0d"
             >
-              <div className="flex size-24 items-center justify-center rounded-[32px] bg-background shadow-pop-lg" data-oid="1c7b83e073">
-                <Sprout className="size-12 text-primary" strokeWidth={2.4} data-oid="b693661e49" />
-              </div>
+              <img src={assetPath("icon.svg")} alt="CarbonSight logo" className="size-24 rounded-[32px] shadow-pop-lg" />
             </motion.div>
             <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5, duration: 0.6 }} data-oid="0aa2ba92f2">
               <h2 className="mt-6 text-center text-5xl font-extrabold tracking-tight text-background" data-oid="c576bb28eb">CarbonSight</h2>
-              <p className="mt-2 text-center text-base font-semibold text-background/85" data-oid="cb47105273">Know the carbon of anything.</p>
+              <p className="mt-2 text-center text-base font-semibold text-background/85" data-oid="cb47105273">See. Scan. Get Healthy.</p>
             </motion.div>
           </motion.div>
         )}

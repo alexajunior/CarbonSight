@@ -1,7 +1,6 @@
 import { Flame, Lightbulb, Star, TrendingDown, TrendingUp } from "lucide-react"
 import { GLOBAL_AVG_DAILY, categoryTotals, formatKg, lastNDays, todayKey, totalForDay, useCarbon, type CategoryId } from "../lib/carbon"
 import { usePoints } from "../lib/points"
-import { DownloadSourceButton } from "./DownloadSourceButton"
 
 const DAY_NAMES = ["S", "M", "T", "W", "T", "F", "S"]
 
@@ -133,7 +132,6 @@ export function ProgressScreen() {
           </p>
         </div>
       </section>
-      <DownloadSourceButton />
     </div>
   )
 }

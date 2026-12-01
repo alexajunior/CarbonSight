@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import { Flame, ScanBarcode, Sprout, WifiOff } from "lucide-react"
+import { Flame, ScanBarcode, WifiOff } from "lucide-react"
 import { Toaster, toast } from "sonner"
 import { CarbonProvider, formatKg, useCarbon } from "../lib/carbon"
 import { PointsProvider } from "../lib/points"
@@ -19,17 +19,17 @@ import { IntroSplash } from "../components/IntroSplash"
 import { useCloudSync } from "../components/useCloudSync"
 import { useOnline } from "../lib/useOnline"
 import { loadModel, modelSavedOffline } from "../lib/detect"
+import { assetPath } from "../lib/assetPath"
 
 function AppHeader({ onScan }: { onScan: () => void }) {
   const { streak } = useCarbon()
   return (
     <header className="mb-5 flex items-center justify-between" data-oid="60a791e1ec" data-oid-component-root="true">
       <div className="flex items-center gap-2" data-oid="a04b9908a6">
-        <span className="flex size-9 items-center justify-center rounded-xl bg-gradient-to-br from-haldi to-saffron text-background shadow-pop-sm" data-oid="337c597c07">
-          <Sprout className="size-5" strokeWidth={2.6} data-oid="839eb34112" />
-        </span>
-        <span className="font-display text-[22px] font-bold tracking-tight" data-oid="7f92051768">
-          Carbon<span className="text-saffron" data-oid="22666155dd">Sight</span>
+        <img src={assetPath("icon.svg")} alt="" className="size-10 rounded-xl shadow-pop-sm" />
+        <span className="min-w-0">
+          <span className="block font-display text-[22px] font-bold leading-tight tracking-tight">CarbonSight</span>
+          <span className="block text-[10px] font-semibold leading-tight text-muted-foreground">See. Scan. Get Healthy.</span>
         </span>
       </div>
       <div className="flex items-center gap-2" data-oid="cd78095d0d">

@@ -1,10 +1,11 @@
 {
   "name": "CarbonSight",
   "short_name": "CarbonSight",
+  "description": "CarbonSight - See. Scan. Get Healthy. Track your carbon footprint with every choice.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#96e6a1",
-  "theme_color": "#333333",
+  "background_color": "#123b32",
+  "theme_color": "#123b32",
   "icons": [
     {
       "src": "favicon.png",

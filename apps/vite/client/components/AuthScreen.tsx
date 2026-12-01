@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react"
-import { ArrowRight, Eye, EyeOff, Loader2, Lock, Mail, Sprout, User } from "lucide-react"
+import { ArrowRight, Eye, EyeOff, Loader2, Lock, Mail, User } from "lucide-react"
 import { useAuth } from "../lib/auth"
+import { assetPath } from "../lib/assetPath"
 
 type Mode = "signup" | "signin"
 
@@ -41,11 +42,10 @@ export function AuthScreen() {
 
       <div className="relative mx-auto flex min-h-screen max-w-[430px] flex-col px-6 pb-10 pt-16" data-oid="eca9a694ab">
         <div className="flex items-center gap-2" data-oid="c7c8bf1cfb">
-          <span className="flex size-10 items-center justify-center rounded-xl bg-gradient-to-br from-haldi to-saffron text-background shadow-pop" data-oid="54e1cad50b">
-            <Sprout className="size-5" strokeWidth={2.6} data-oid="e4024fafed" />
-          </span>
-          <span className="text-2xl font-extrabold tracking-tight" data-oid="4c3c17846b">
-            Carbon<span className="text-saffron" data-oid="aa5a881ceb">Sight</span>
+          <img src={assetPath("icon.svg")} alt="" className="size-10 rounded-xl shadow-pop" />
+          <span>
+            <span className="block text-2xl font-extrabold leading-tight tracking-tight" data-oid="4c3c17846b">CarbonSight</span>
+            <span className="block text-xs font-semibold text-muted-foreground">See. Scan. Get Healthy.</span>
           </span>
         </div>
 

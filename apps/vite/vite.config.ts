@@ -29,20 +29,20 @@ export default defineConfig({
     VitePWA({
       registerType: "autoUpdate",
       injectRegister: "auto",
-      includeAssets: ["icon.svg", "mercury-stock/*.jpg"],
+      includeAssets: ["icon.svg", "favicon.svg", "favicon.png", "favicon.ico", "mercury-stock/*.jpg"],
       manifest: {
         name: "CarbonSight",
         short_name: "CarbonSight",
-        description: "Know the carbon of anything. Scan, track and reduce your footprint.",
-        theme_color: "#1e9a62",
+        description: "CarbonSight — See. Scan. Get Healthy. Track your carbon footprint with every choice.",
+        theme_color: "#123b32",
         background_color: "#f6f6f8",
         display: "standalone",
         orientation: "portrait",
         start_url: ".",
         scope: ".",
         icons: [
-          { src: "icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" },
-          { src: "icon.svg", sizes: "any", type: "image/svg+xml", purpose: "maskable" },
+          { src: "favicon.png", sizes: "512x512", type: "image/png", purpose: "any maskable" },
+          { src: "favicon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" },
         ],
       },
       workbox: {
