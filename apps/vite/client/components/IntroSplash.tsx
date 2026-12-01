@@ -49,6 +49,7 @@ export function IntroSplash({ onDone }: { onDone: () => void }) {
       animate={leaving ? { opacity: 0, scale: 1.06 } : { opacity: 1, scale: 1 }}
       transition={{ duration: FADE_MS / 1000, ease: [0.16, 1, 0.3, 1] as const }} data-oid="30e2a146f9" data-oid-component-root="true" data-oid-text-editable="false"
     >
+      <div className="intro-film">
       <AnimatePresence>
         {step === 0 && (
           <motion.div key="s0" className="absolute inset-0" data-oid="1b68dea981" {...kenBurns} data-oid-component="1b68dea981" data-oid-attr-dynamic="placeholder">
@@ -137,6 +138,30 @@ export function IntroSplash({ onDone }: { onDone: () => void }) {
           </motion.div>
         )}
       </AnimatePresence>
+      </div>
+
+      <aside className="intro-about" aria-label="About CarbonSight">
+        <div className="intro-about-brand">
+          <img src={assetPath("icon.svg")} alt="" />
+          <span>
+            <strong>CarbonSight</strong>
+            <small>See. Scan. Get Healthy.</small>
+          </span>
+        </div>
+
+        <div className="intro-about-copy">
+          <p className="intro-about-eyebrow">BETTER CHOICES START WITH CLARITY</p>
+          <h2>A little more good in every meal.</h2>
+          <p>Understand what you eat and its impact, then make healthier choices for you and the planet.</p>
+        </div>
+
+        <div className="intro-about-footer">
+          <p aria-live="polite">{step < 3 ? `Story ${step + 1} of 3` : "Opening your dashboard"}</p>
+          <button type="button" onClick={() => setLeaving(true)}>
+            Skip intro <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </aside>
     </motion.div>
   )
 }

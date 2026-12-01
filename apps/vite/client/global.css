@@ -204,6 +204,10 @@
   gap: 1.5rem;
 }
 
+.intro-about {
+  display: none;
+}
+
 @media (min-width: 1024px) {
   .app-tabbar {
     position: static;
@@ -303,5 +307,122 @@
   .intro-splash {
     max-width: none;
     margin: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(20rem, 0.8fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 6rem);
+    padding: clamp(1.5rem, 5vw, 5rem);
+  }
+
+  .intro-film {
+    position: relative;
+    grid-column: 1;
+    height: min(78vh, 760px);
+    min-height: min(70vh, 560px);
+    overflow: hidden;
+    border-radius: 2rem;
+  }
+
+  .intro-about {
+    display: flex;
+    grid-column: 2;
+    height: min(78vh, 760px);
+    min-height: min(70vh, 560px);
+    flex-direction: column;
+    justify-content: space-between;
+    padding-block: clamp(1.5rem, 4vh, 3rem);
+    color: var(--background);
+  }
+
+  .intro-about-brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .intro-about-brand img {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 1.25rem;
+    box-shadow: var(--shadow-pop-lg);
+  }
+
+  .intro-about-brand strong,
+  .intro-about-brand small {
+    display: block;
+  }
+
+  .intro-about-brand strong {
+    font-family: "Sora", ui-sans-serif, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+
+  .intro-about-brand small {
+    margin-top: 0.2rem;
+    color: rgb(255 255 255 / 0.72);
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .intro-about-copy {
+    max-width: 34rem;
+  }
+
+  .intro-about-eyebrow {
+    color: var(--haldi);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+  }
+
+  .intro-about-copy h2 {
+    margin-top: 1rem;
+    font-family: "Sora", ui-sans-serif, sans-serif;
+    font-size: clamp(2.25rem, 4vw, 4rem);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.05;
+  }
+
+  .intro-about-copy > p:last-child {
+    max-width: 30rem;
+    margin-top: 1.25rem;
+    color: rgb(255 255 255 / 0.76);
+    font-size: clamp(1rem, 1.2vw, 1.15rem);
+    line-height: 1.7;
+  }
+
+  .intro-about-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    color: rgb(255 255 255 / 0.7);
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  .intro-about-footer button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid rgb(255 255 255 / 0.28);
+    border-radius: 999px;
+    color: var(--background);
+    font-weight: 700;
+    transition: background-color 160ms ease, border-color 160ms ease;
+  }
+
+  .intro-about-footer button:hover {
+    border-color: rgb(255 255 255 / 0.6);
+    background: rgb(255 255 255 / 0.1);
+  }
+
+  .intro-about-footer button:focus-visible {
+    outline: 2px solid var(--haldi);
+    outline-offset: 3px;
   }
 }
